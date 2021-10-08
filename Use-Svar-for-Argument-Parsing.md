@@ -1,0 +1,1 @@
+This page tell how to use svar
